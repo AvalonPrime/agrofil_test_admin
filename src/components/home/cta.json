@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_home_ctas",
+  "info": {
+    "displayName": "10. CTA — призыв к действию",
+    "description": "Нижний баннер на главной",
+    "icon": "cursor"
+  },
+  "attributes": {
+    "title": { "type": "string" },
+    "buttonLabel": { "type": "string" },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "overlayImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_home_abouts",
+  "info": {
+    "displayName": "4. О компании",
+    "description": "About-блок на главной",
+    "icon": "information"
+  },
+  "attributes": {
+    "productsLabel": { "type": "string" },
+    "soilLabel": { "type": "string" },
+    "title": { "type": "text" },
+    "paragraph1": { "type": "text" },
+    "paragraph2": { "type": "text" },
+    "viewMoreButton": { "type": "string" },
+    "harvestLabel": { "type": "string" },
+    "yearsLabel": { "type": "string" },
+    "sectionLabel": { "type": "string" },
+    "imagePrimary": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "imageSecondary": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

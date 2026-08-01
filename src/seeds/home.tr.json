@@ -1,0 +1,204 @@
+{
+  "locale": "tr",
+  "hero": {
+    "title": "En iyi hasat için doğal ve sürdürülebilir çözümler",
+    "exploreButton": "Ürünleri keşfet",
+    "scrollHint": "Aşağı kaydır",
+    "customersLabel": "Dünya çapında mutlu müşteri",
+    "farmersLabel": "Bağlı çiftçiler",
+    "joinButton": "Başlayın"
+  },
+  "offerings": {
+    "eyebrow": "Ürün grupları",
+    "title": "Daha sağlıklı ürünler ve daha güçlü verim için granül, suda çözünür ve sıvı bitki besinleri",
+    "items": [
+      {
+        "title": "Damlama gübreler",
+        "description": "Hassas fertigasyon için suda çözünür NPK formülleri",
+        "slug": "drip"
+      },
+      {
+        "title": "Kimyasal gübreler",
+        "description": "Verimli ve sağlıklı büyüme için özel bitki besin maddeleri",
+        "slug": "chemical"
+      },
+      {
+        "title": "Organik gübreler",
+        "description": "Toprağı zenginleştiren ve güçlü büyümeyi destekleyen doğal çözümler",
+        "slug": "organic"
+      },
+      {
+        "title": "Orgamineral gübreler",
+        "description": "Dengeli gelişim için organik ve mineral beslenme",
+        "slug": "orgamineral"
+      },
+      {
+        "title": "Mikro element gübreler",
+        "description": "Bitki kalitesini ve verimi artıran temel mikro besinler",
+        "slug": "micro"
+      }
+    ]
+  },
+  "methods": {
+    "eyebrow": "Ürün yöntemleri",
+    "title": "Tarım sektöründe kaliteli ve yenilikçi ürün grupları ile verimli çözümler",
+    "viewButton": "Ürünleri göster",
+    "items": [
+      {
+        "title": "Organik gübreler",
+        "description": "Bitkilerinize hak ettikleri doğal besinleri verin ve birinci sınıf organik gübremizle sağlıklı, sürdürülebilir ürünlerin tadını çıkarın",
+        "slug": "organic"
+      },
+      {
+        "title": "Kimyasal gübreler",
+        "description": "Gelişmiş kimyasal gübremizle ürünlerinizde optimum büyümeyi yakalayın ve inanılmaz verimler elde edin",
+        "slug": "chemical"
+      },
+      {
+        "title": "Damlama gübreler",
+        "description": "Premium damla gübremizle bitkilerinize hak ettikleri doğal besinleri verin ve sağlıklı, sürdürülebilir ürünlerin tadını çıkarın",
+        "slug": "drip"
+      },
+      {
+        "title": "Mikro elementler",
+        "description": "Bitkilerinize hak ettikleri doğal besinleri verin ve birinci sınıf mikro element gübremizle sağlıklı, sürdürülebilir ürünlerin tadını çıkarın",
+        "slug": "micro"
+      },
+      {
+        "title": "Orgamineral gübreler",
+        "description": "Premium organomineral gübremizle bitkilerinize hak ettikleri doğal besinleri verin ve sağlıklı, sürdürülebilir ürünlerin tadını çıkarın",
+        "slug": "orgamineral"
+      }
+    ]
+  },
+  "about": {
+    "productsLabel": "Gübre ürünleri",
+    "soilLabel": "Sağlıklı toprak odaklı",
+    "title": "Yeşil çözümler: daha sağlıklı bir gezegen için gübre",
+    "paragraph1": "Agrofil Gübre, 2019 yılında kurulan, çeşitli tarımsal ürünlere uygun granül, suda çözünür ve sıvı en kaliteli bitki besin maddelerini üreten bir Türk gübre üreticisidir.",
+    "paragraph2": "Tarımsal deneyim ve çiftçi ihtiyaçları üzerine kurulu olarak sağlıklı ürün büyümesini destekliyor, ürünlerimizi ve ihracat faaliyetlerimizi dünya çapında yeni pazarlara taşıyoruz.",
+    "viewMoreButton": "Daha fazla",
+    "harvestLabel": "En iyi hasat odaklı",
+    "yearsLabel": "Aktif yıllar",
+    "sectionLabel": "Hakkımızda"
+  },
+  "trustedText": "Önde gelen tarım ortakları tarafından güvenilir",
+  "products": {
+    "eyebrow": "Ürünlerimiz",
+    "title": "Sağlıklı ve güçlü ürün büyümesi için en kaliteli bitki besin maddeleri",
+    "items": [
+      {
+        "title": "Damlama gübreler",
+        "slug": "drip"
+      },
+      {
+        "title": "Organik gübreler",
+        "slug": "organic"
+      },
+      {
+        "title": "Kimyasal gübreler",
+        "slug": "chemical"
+      },
+      {
+        "title": "Mikro elementler",
+        "slug": "micro"
+      }
+    ]
+  },
+  "choose": {
+    "eyebrow": "Neden Agrofil",
+    "title": "Verimliliği artıran ve sağlıklı ürün büyümesini destekleyen yenilikçi ve sürdürülebilir gübreler",
+    "items": [
+      {
+        "title": "Kalite önceliği",
+        "description": "Ürünlerimizin ve işlerimizin kalitesini garanti altına almak en büyük önceliğimiz ve sorumluluğumuzdur",
+        "slug": "quality"
+      },
+      {
+        "title": "Bütünlük",
+        "description": "Büyümemiz müşterilerimize karşı güvenilirlik, şeffaflık ve dürüstlük temeline dayanır",
+        "slug": "integrity"
+      },
+      {
+        "title": "Sürekli inovasyon",
+        "description": "En iyi hammaddeleri kullanıyor ve her yıl yenilik yapıyoruz",
+        "slug": "innovation"
+      },
+      {
+        "title": "Küresel hedef",
+        "description": "Çalışmalarımızı ve ürünlerimizi dünya çapında yeni tarım pazarlarına taşıyoruz",
+        "slug": "global"
+      }
+    ]
+  },
+  "focus": {
+    "word1": "Gübre",
+    "word2": "için",
+    "word3": "Yeşil",
+    "word4": "Gelecek",
+    "items": [
+      {
+        "title": "Sürdürülebilirliğe odak",
+        "description": "İklim değişikliğiyle mücadele eden ve çevresel sürdürülebilirliği destekleyen yenilikçi yaklaşımlar",
+        "slug": "eco"
+      },
+      {
+        "title": "Dengeli bitki beslenmesi",
+        "description": "Toprağı zenginleştiren, ürün kalitesini ve miktarını artıran organik ve kimyasal gübreler",
+        "slug": "balanced"
+      },
+      {
+        "title": "Üstün kaliteli besinler",
+        "description": "Dünya çapında sağlıklı ve güçlü ürün büyümesi için yüksek kaliteli bitki besin maddeleri",
+        "slug": "quality"
+      }
+    ]
+  },
+  "process": {
+    "title": "Ürün yaklaşımımız",
+    "subtitle": "Tarımda kaliteli ve yenilikçi ürün gruplarıyla verimli çözümler sunuyoruz",
+    "viewButton": "Ürünleri göster",
+    "items": [
+      {
+        "title": "Toprak zenginleştirme",
+        "description": "Organik gübreler sağlıklı ve sürdürülebilir ürünler için doğal beslenme sağlar",
+        "slug": "soil"
+      },
+      {
+        "title": "Besin formülleri",
+        "description": "Çeşitli tarımsal ürünler için granül, suda çözünür ve sıvı bitki besin maddeleri",
+        "slug": "nutrient"
+      },
+      {
+        "title": "Daha yüksek verim",
+        "description": "Gelişmiş kimyasal gübreler optimum büyüme ve inanılmaz verimler sağlar",
+        "slug": "yields"
+      },
+      {
+        "title": "Dengeli beslenme",
+        "description": "Orgamineral gübreler güçlü ürünler için organik ve mineral destek birleştirir",
+        "slug": "balanced"
+      },
+      {
+        "title": "Damla fertigasyon",
+        "description": "Premium damlama NPK gübreleri fertigasyon ile hassas beslenme sağlar",
+        "slug": "drip"
+      },
+      {
+        "title": "Mikro element bakımı",
+        "description": "Mikro element gübreleri daha güçlü bitki performansı için temel besinler sağlar",
+        "slug": "micro"
+      }
+    ]
+  },
+  "impact": {
+    "title": "Daha yeşil bir gelecek için toprağı besleyen gübrelerle tarımsal verimliliği artırıyoruz",
+    "text": "Gübre sektörü toprağı temel besinlerle zenginleştirerek verimin kalitesini ve miktarını artırır; sürdürülebilir tarımı ve küresel gıda güvenliğini destekler",
+    "yieldLabel": "Agrofil gübre çözümleriyle ürün veriminde artış",
+    "supportLabel": "Güvenilir bitki beslenmesiyle dünya çapında çiftçileri destekliyoruz"
+  },
+  "cta": {
+    "title": "Daha yeşil bir gelecek için toprağı besliyoruz",
+    "buttonLabel": "Başlayın"
+  }
+}

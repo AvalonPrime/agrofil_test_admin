@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_home_trusteds",
+  "info": {
+    "displayName": "Trusted — партнёры",
+    "description": "Текст и логотипы партнёров на главной",
+    "icon": "briefcase"
+  },
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "logos": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

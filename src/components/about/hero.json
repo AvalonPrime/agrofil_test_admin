@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_about_heroes",
+  "info": {
+    "displayName": "1. Hero",
+    "description": "Первый экран About — тексты и баннеры",
+    "icon": "picture"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "cta": { "type": "string" },
+    "cardTitle": { "type": "string" },
+    "cardText": { "type": "text" },
+    "imageLeft": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "imageRight": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "locale": "en",
+  "hero": {
+    "eyebrow": "About us",
+    "title": "Natural and sustainable solutions for the best harvest",
+    "cta": "Our products",
+    "cardTitle": "Supporting farmers worldwide",
+    "cardText": "We deliver high-quality plant nutrients that meet farmers’ needs for healthy and vigorous crop growth"
+  },
+  "impact": {
+    "eyebrow": "Our Impact",
+    "title": "Built on experience since 2019, our numbers reflect export growth, partnerships and reliable fertilizer production",
+    "productsLabel": "Fertilizer products",
+    "suppliersLabel": "Supplier companies",
+    "teamLabel": "Team members",
+    "exportLabel": "Export processes"
+  },
+  "mission": {
+    "eyebrow": "Mission & vision",
+    "title": "Innovative and sustainable fertilizers to enhance productivity and healthy crop growth",
+    "text": "At Agrofil Fertilizer, we provide innovative and sustainable fertilizers to enhance agricultural productivity and support healthy crop growth worldwide",
+    "cta": "Our mission",
+    "qualityTitle": "Quality",
+    "qualityDesc": "We guarantee our products and our work quality since it is our top priority and responsibility",
+    "integrityTitle": "Integrity",
+    "integrityDesc": "Our growth is based on the reliability, transparency and honesty with our customers, using the best raw materials and innovating year after year"
+  },
+  "trustedText": "Trusted by leading agricultural partners",
+  "choose": {
+    "title": "Our key strengths built on quality, integrity and sustainable agriculture",
+    "items": [
+      {
+        "title": "Commitment to quality",
+        "description": "We guarantee our products and our work quality as our top priority and responsibility",
+        "slug": "quality"
+      },
+      {
+        "title": "Sustainable innovation",
+        "description": "We use the best raw materials and keep innovating year after year",
+        "slug": "innovation"
+      },
+      {
+        "title": "Global partnerships",
+        "description": "We aim to expand internationally and build strong partnerships for sustainable agriculture",
+        "slug": "global"
+      }
+    ]
+  },
+  "grow": {
+    "eyebrow": "What We Produce",
+    "title": "Top-quality plant nutrients in granular, water-soluble and liquid forms",
+    "text": "Agrofil Fertilizer is a Turkish manufacturer of fertilizers, established in 2019, producing top-quality plant nutrients: Granular, Water-soluble, and Liquid, suitable for various agricultural crops",
+    "items": [
+      {
+        "title": "Organic fertilizers",
+        "slug": "organic"
+      },
+      {
+        "title": "Drip fertilizers",
+        "slug": "drip"
+      },
+      {
+        "title": "Chemical fertilizers",
+        "slug": "chemical"
+      },
+      {
+        "title": "Microelement fertilizers",
+        "slug": "micro"
+      }
+    ]
+  },
+  "quality": {
+    "eyebrow": "Sustainability & Practices",
+    "title": "Producing with care to ensure quality, sustainability and growth",
+    "items": [
+      {
+        "title": "Organic fertilizers",
+        "description": "Premium organic fertilizers that give plants the natural nourishment they deserve",
+        "slug": "organic"
+      },
+      {
+        "title": "Chemical fertilizers",
+        "description": "Advanced chemical fertilizers designed for optimal crop growth and higher yields",
+        "slug": "chemical"
+      },
+      {
+        "title": "Drip fertilizers",
+        "description": "Premium drip NPK fertilizers for precise plant nourishment and sustainable crops",
+        "slug": "drip"
+      },
+      {
+        "title": "Microelement fertilizers",
+        "description": "Essential micronutrients that improve plant quality and crop performance",
+        "slug": "micro"
+      },
+      {
+        "title": "Orgamineral fertilizers",
+        "description": "Combined organic and mineral nutrition for healthy and vigorous crop growth",
+        "slug": "orgamineral"
+      }
+    ]
+  },
+  "insights": {
+    "eyebrow": "Our Team",
+    "title": "Precision and efficiency through advanced technologies and effective practices",
+    "text": "Agrofil ensures precision and efficiency in its management through the use of advanced technologies and effective practices, resulting in the highest levels of quality and reliability in its products",
+    "qualityLabel": "Quality",
+    "integrityLabel": "Integrity",
+    "innovationLabel": "Innovation"
+  },
+  "team": {
+    "eyebrow": "Our Team",
+    "title": "Get to know the people behind Agrofil Fertilizer",
+    "members": [
+      {
+        "name": "Mahir Kanlı",
+        "role": "Co-Founder",
+        "slug": "mahir"
+      },
+      {
+        "name": "Betül Kanlı",
+        "role": "CEO",
+        "slug": "betul"
+      },
+      {
+        "name": "Wasim Darwiş",
+        "role": "Manufacture Manager",
+        "slug": "wasim"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_contact_forms",
+  "info": {
+    "displayName": "3. Форма",
+    "icon": "write"
+  },
+  "attributes": {
+    "successMessage": { "type": "string" },
+    "errorMessage": { "type": "string" },
+    "namePlaceholder": { "type": "string" },
+    "emailPlaceholder": { "type": "string" },
+    "phonePlaceholder": { "type": "string" },
+    "farmingPlaceholder": { "type": "string" },
+    "farmingMixed": { "type": "string" },
+    "farmingAgroforestry": { "type": "string" },
+    "farmingPlantation": { "type": "string" },
+    "subjectPlaceholder": { "type": "string" },
+    "subjectAgriculture": { "type": "string" },
+    "subjectAgronomy": { "type": "string" },
+    "subjectHorticulture": { "type": "string" },
+    "messagePlaceholder": { "type": "string" },
+    "submit": { "type": "string" },
+    "submitNow": { "type": "string" }
+  }
+}

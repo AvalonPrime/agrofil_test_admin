@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_global_footers",
+  "info": {
+    "displayName": "Футер",
+    "description": "Тексты и контакты в подвале",
+    "icon": "layer"
+  },
+  "attributes": {
+    "description": { "type": "text" },
+    "quickLinks": { "type": "string" },
+    "utilityPages": { "type": "string" },
+    "marquee": { "type": "string" },
+    "phone": { "type": "string" },
+    "address": { "type": "text" }
+  }
+}

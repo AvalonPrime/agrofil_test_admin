@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_product_dosage_rows",
+  "info": {
+    "displayName": "Строка дозировки",
+    "icon": "grid"
+  },
+  "attributes": {
+    "plants": { "type": "string" },
+    "dosage": { "type": "string" },
+    "application": { "type": "text" }
+  }
+}

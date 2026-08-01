@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_home_heroes",
+  "info": {
+    "displayName": "1. Hero — первый экран",
+    "description": "Главный заголовок, кнопки, видео и аватары",
+    "icon": "picture"
+  },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "exploreButton": { "type": "string" },
+    "scrollHint": { "type": "string" },
+    "customersLabel": { "type": "string" },
+    "farmersLabel": { "type": "string" },
+    "joinButton": { "type": "string" },
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["videos"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "videoWebm": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["videos"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "videoPoster": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "avatars": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

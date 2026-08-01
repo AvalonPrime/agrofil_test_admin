@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_home_impacts",
+  "info": {
+    "displayName": "9. Влияние / Impact",
+    "description": "Итоговый блок с цифрами и текстом",
+    "icon": "chartBubble"
+  },
+  "attributes": {
+    "title": { "type": "text" },
+    "text": { "type": "text" },
+    "yieldLabel": { "type": "string" },
+    "supportLabel": { "type": "string" },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "iconYield": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "iconSupport": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

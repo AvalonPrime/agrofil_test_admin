@@ -1,0 +1,82 @@
+{
+  "locale": "tr",
+  "banner": {
+    "eyebrow": "İletişim",
+    "title": "Agrofil ile iletişime geçin"
+  },
+  "reach": {
+    "title": "Bizi arayın, e-posta gönderin veya ofisimizi ziyaret edin",
+    "emailLabel": "E-posta",
+    "phoneLabel": "Telefon Numarası",
+    "locationLabel": "Ofis yeri",
+    "address": "Fevziçakmak Mah. 10762. Sok. A1-Blok No: 12C Karatay / KONYA",
+    "phone": "+90 552 634 44 43",
+    "email": "agrofil@agrofil.com.tr",
+    "emailExport": "export@agrofil.com.tr",
+    "hoursNote": "Her gün, her saat arayabilir veya e-posta gönderebilirsiniz. Sosyal medya hesaplarımız üzerinden de ulaşabilirsiniz!"
+  },
+  "form": {
+    "successMessage": "Teşekkürler! Mesajınız alındı!",
+    "errorMessage": "Form gönderilirken bir hata oluştu.",
+    "namePlaceholder": "Adınız*",
+    "emailPlaceholder": "E-posta adresiniz*",
+    "phonePlaceholder": "Telefonunuz*",
+    "farmingPlaceholder": "Tarım türü",
+    "farmingMixed": "Karma tarım",
+    "farmingAgroforestry": "Agroforestry",
+    "farmingPlantation": "Plantasyon tarımı",
+    "subjectPlaceholder": "Konu",
+    "subjectAgriculture": "Tarım",
+    "subjectAgronomy": "Agronomi",
+    "subjectHorticulture": "Bahçecilik",
+    "messagePlaceholder": "Mesajınız",
+    "submit": "Gönder",
+    "submitNow": "Şimdi gönder"
+  },
+  "faq": {
+    "eyebrow": "SSS",
+    "title": "Agrofil gübreleri ve destek hakkında sık sorulan sorular",
+    "items": [
+      {
+        "question": "Agrofil hangi gübre türlerini üretir?",
+        "answer": "Agrofil; damlama NPK, kimyasal, organik, orgamineral, mikro element, düz ve azot gübreleri dahil granül, suda çözünür ve sıvı bitki besin maddeleri üretir.",
+        "slug": "faq-1"
+      },
+      {
+        "question": "Agrofil nerede bulunuyor?",
+        "answer": "Ofisimiz Fevziçakmak Mah. 10762. Sok. A1-Blok No: 12C Karatay / Konya, Türkiye adresindedir.",
+        "slug": "faq-2"
+      },
+      {
+        "question": "İhracat ekibine nasıl ulaşabilirim?",
+        "answer": "İhracat talepleri için export@agrofil.com.tr adresine yazın veya +90 552 634 44 43 numarasını arayın.",
+        "slug": "faq-3"
+      },
+      {
+        "question": "Hangi ürün gruplarını sunuyorsunuz?",
+        "answer": "Damlama (NPK), kimyasal, organik, orgamineral, mikro element, düz ve azot gübre grupları sunuyoruz.",
+        "slug": "faq-4"
+      },
+      {
+        "question": "Organik gübre üretiyor musunuz?",
+        "answer": "Evet. Organik gübre yelpazemizde King Root, Fil Seaweed, Rapid Growth, Power Humi+K ve daha fazlası yer alır.",
+        "slug": "faq-5"
+      },
+      {
+        "question": "Damlama (NPK) gübreler ne için kullanılır?",
+        "answer": "Damlama NPK gübreleri, fertigasyon yoluyla hassas bitki beslenmesi sağlar ve sağlıklı, sürdürülebilir ürünleri destekler.",
+        "slug": "faq-6"
+      },
+      {
+        "question": "Çalışma saatleriniz nedir?",
+        "answer": "Pazartesi–Cuma 8:00–18:00. Cumartesi ve Pazar ofis dışıdır; yine de her gün arayabilir veya e-posta gönderebilirsiniz.",
+        "slug": "faq-7"
+      },
+      {
+        "question": "Ürün detayları veya katalog nasıl alınır?",
+        "answer": "Ürün gruplarımıza çevrimiçi göz atın veya katalog ve ürün bilgisi için bizimle iletişime geçin.",
+        "slug": "faq-8"
+      }
+    ]
+  }
+}

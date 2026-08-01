@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_about_insights",
+  "info": {
+    "displayName": "7. Insights / команда intro",
+    "icon": "lightbulb"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "text": { "type": "text" },
+    "qualityLabel": { "type": "string" },
+    "integrityLabel": { "type": "string" },
+    "innovationLabel": { "type": "string" },
+    "imageQuality": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "imageIntegrity": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "imageInnovation": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "imageMain": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

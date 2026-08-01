@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_home_methods",
+  "info": {
+    "displayName": "3. Методы / линейки",
+    "description": "Блок product methods (farming)",
+    "icon": "bulletList"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "viewButton": { "type": "string" },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-card"
+    }
+  }
+}

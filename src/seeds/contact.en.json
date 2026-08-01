@@ -1,0 +1,82 @@
+{
+  "locale": "en",
+  "banner": {
+    "eyebrow": "Contact us",
+    "title": "Get in touch with Agrofil"
+  },
+  "reach": {
+    "title": "Contact us anytime — call, email or visit our office",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone Number",
+    "locationLabel": "Office Location",
+    "address": "Fevziçakmak Mah. 10762. Sok. A1-Blok No: 12C Karatay / KONYA",
+    "phone": "+90 552 634 44 43",
+    "email": "agrofil@agrofil.com.tr",
+    "emailExport": "export@agrofil.com.tr",
+    "hoursNote": "But you can call or email any day, any time. Or contact us via one of our social media profiles!"
+  },
+  "form": {
+    "successMessage": "Thank you! Your submission has been received!",
+    "errorMessage": "Oops! Something went wrong while submitting the form.",
+    "namePlaceholder": "Your Name*",
+    "emailPlaceholder": "Your Email*",
+    "phonePlaceholder": "Your phone*",
+    "farmingPlaceholder": "Farming type",
+    "farmingMixed": "Mixed farming",
+    "farmingAgroforestry": "Agroforestry",
+    "farmingPlantation": "Plantation farming",
+    "subjectPlaceholder": "Subject",
+    "subjectAgriculture": "Agriculture",
+    "subjectAgronomy": "Agronomy",
+    "subjectHorticulture": "Horticulture",
+    "messagePlaceholder": "Message",
+    "submit": "Submit",
+    "submitNow": "Submit now"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Your questions answered about Agrofil fertilizers and support",
+    "items": [
+      {
+        "question": "What types of fertilizers does Agrofil produce?",
+        "answer": "Agrofil produces granular, water-soluble and liquid plant nutrients, including drip NPK, chemical, organic, orgamineral, microelement, straight and nitrogen fertilizers.",
+        "slug": "faq-1"
+      },
+      {
+        "question": "Where is Agrofil located?",
+        "answer": "Our office is at Fevziçakmak Mah. 10762. Sok. A1-Blok No: 12C Karatay / Konya, Turkey.",
+        "slug": "faq-2"
+      },
+      {
+        "question": "How can I contact the export team?",
+        "answer": "For export inquiries, email export@agrofil.com.tr or call +90 552 634 44 43.",
+        "slug": "faq-3"
+      },
+      {
+        "question": "What product groups do you offer?",
+        "answer": "We offer drip (NPK), chemical, organic, orgamineral, microelements, straight and nitrogen fertilizer groups.",
+        "slug": "faq-4"
+      },
+      {
+        "question": "Do you produce organic fertilizers?",
+        "answer": "Yes. Our organic fertilizer range includes products such as King Root, Fil Seaweed, Rapid Growth, Power Humi+K and more.",
+        "slug": "faq-5"
+      },
+      {
+        "question": "What are drip (NPK) fertilizers used for?",
+        "answer": "Drip NPK fertilizers deliver precise plant nourishment through fertigation for healthy and sustainable crops.",
+        "slug": "faq-6"
+      },
+      {
+        "question": "What are your office hours?",
+        "answer": "Monday to Friday, 8:00–18:00. Saturday and Sunday are out of office, but you can call or email any day.",
+        "slug": "faq-7"
+      },
+      {
+        "question": "How do I get product details or a catalog?",
+        "answer": "Browse our product groups online or contact us for catalog details and product information.",
+        "slug": "faq-8"
+      }
+    ]
+  }
+}

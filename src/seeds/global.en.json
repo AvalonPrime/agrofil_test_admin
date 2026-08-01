@@ -1,0 +1,32 @@
+{
+  "locale": "en",
+  "topbar": "Nourishing the earth for a greener future with quality plant nutrition",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "pages": "Pages",
+    "products": "Products",
+    "service": "Products",
+    "blog": "Blog",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "farmPackage": "Farm package",
+    "serviceDetails": "Service details",
+    "blogPost": "Blog post",
+    "passwordProtected": "Password protected",
+    "getStarted": "Get Started",
+    "language": "English"
+  },
+  "footer": {
+    "description": "Agrofil Gübre is a Turkish fertilizer manufacturer producing granular, water-soluble and liquid plant nutrients for healthy crop growth worldwide.",
+    "quickLinks": "Quick links",
+    "utilityPages": "Utility pages",
+    "marquee": "* Agrofil * Fertilizers",
+    "phone": "+90 552 634 44 43",
+    "address": "Fevziçakmak Mah. 10762. Sok. A1-Blok No: 12C Karatay / KONYA"
+  },
+  "cta": {
+    "title": "Nourishing the earth for a greener future",
+    "buttonLabel": "Get Started"
+  }
+}

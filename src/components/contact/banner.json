@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_contact_banners",
+  "info": {
+    "displayName": "1. Баннер",
+    "description": "Заголовок и фоновое изображение",
+    "icon": "picture"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "string" },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

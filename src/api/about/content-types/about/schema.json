@@ -1,0 +1,73 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "О компании",
+    "description": "Страница About. EN / TR / AR."
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "repeatable": false,
+      "component": "about.hero",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "impact": {
+      "type": "component",
+      "repeatable": false,
+      "component": "about.impact",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "mission": {
+      "type": "component",
+      "repeatable": false,
+      "component": "about.mission",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "trustedText": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "trustedLogos": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "choose": {
+      "type": "component",
+      "repeatable": false,
+      "component": "about.choose",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "grow": {
+      "type": "component",
+      "repeatable": false,
+      "component": "about.grow",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "quality": {
+      "type": "component",
+      "repeatable": false,
+      "component": "about.quality",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "insights": {
+      "type": "component",
+      "repeatable": false,
+      "component": "about.insights",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "team": {
+      "type": "component",
+      "repeatable": false,
+      "component": "about.team",
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

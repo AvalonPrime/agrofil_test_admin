@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_shared_label_items",
+  "info": {
+    "displayName": "Пункт списка",
+    "description": "Короткий пункт с опциональным фото",
+    "icon": "priceTag"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

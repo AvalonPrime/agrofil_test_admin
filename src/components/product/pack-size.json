@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_product_pack_sizes",
+  "info": {
+    "displayName": "Фасовка",
+    "icon": "shoppingCart"
+  },
+  "attributes": {
+    "label": { "type": "string", "required": true }
+  }
+}

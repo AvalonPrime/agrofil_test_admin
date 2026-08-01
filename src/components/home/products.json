@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_home_products_sections",
+  "info": {
+    "displayName": "5. Наши продукты",
+    "description": "Карусель / список продуктов",
+    "icon": "shoppingCart"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.label-item"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_about_chooses",
+  "info": {
+    "displayName": "4. Сильные стороны",
+    "icon": "star"
+  },
+  "attributes": {
+    "title": { "type": "text" },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-card"
+    }
+  }
+}

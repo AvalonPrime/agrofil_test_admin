@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_contact_reaches",
+  "info": {
+    "displayName": "2. Контакты",
+    "icon": "phone"
+  },
+  "attributes": {
+    "title": { "type": "text" },
+    "emailLabel": { "type": "string" },
+    "phoneLabel": { "type": "string" },
+    "locationLabel": { "type": "string" },
+    "address": { "type": "text" },
+    "phone": { "type": "string" },
+    "email": { "type": "string" },
+    "emailExport": { "type": "string" },
+    "hoursNote": { "type": "text" }
+  }
+}

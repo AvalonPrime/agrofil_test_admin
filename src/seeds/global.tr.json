@@ -1,0 +1,32 @@
+{
+  "locale": "tr",
+  "topbar": "Kaliteli bitki beslenmesi ile daha yeşil bir gelecek için toprağı besliyoruz",
+  "nav": {
+    "home": "Anasayfa",
+    "about": "Hakkımızda",
+    "pages": "Sayfalar",
+    "products": "Ürünler",
+    "service": "Ürünler",
+    "blog": "Blog",
+    "contact": "İletişim",
+    "faq": "SSS",
+    "farmPackage": "Ürün paketi",
+    "serviceDetails": "Ürün detayı",
+    "blogPost": "Blog yazısı",
+    "passwordProtected": "Şifre korumalı",
+    "getStarted": "Başlayın",
+    "language": "Türkçe"
+  },
+  "footer": {
+    "description": "Agrofil Gübre, 2019’da kurulan ve granül, suda çözünür ve sıvı bitki besin maddeleri üreten bir Türk gübre üreticisidir.",
+    "quickLinks": "Hızlı bağlantılar",
+    "utilityPages": "Yardımcı sayfalar",
+    "marquee": "* Agrofil * Gübreler",
+    "phone": "+90 552 634 44 43",
+    "address": "Fevziçakmak Mah. 10762. Sok. A1-Blok No: 12C Karatay / KONYA"
+  },
+  "cta": {
+    "title": "Daha yeşil bir gelecek için toprağı besliyoruz",
+    "buttonLabel": "Başlayın"
+  }
+}

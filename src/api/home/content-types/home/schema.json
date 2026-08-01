@@ -1,0 +1,90 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "Главная страница",
+    "description": "Контент и медиа главной Agrofil. EN / TR / AR (глобус)."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.hero",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "offerings": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.offerings",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "methods": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.methods",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "about": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.about",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "trusted": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.trusted",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "trustedText": {
+      "type": "string",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "products": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.products",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "choose": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.choose",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "focus": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.focus",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "process": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.process",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "impact": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.impact",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "cta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home.cta",
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

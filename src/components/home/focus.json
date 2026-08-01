@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_home_focuses",
+  "info": {
+    "displayName": "7. Фокус / слоган",
+    "description": "Крупные слова и три акцента",
+    "icon": "feather"
+  },
+  "attributes": {
+    "word1": { "type": "string" },
+    "word2": { "type": "string" },
+    "word3": { "type": "string" },
+    "word4": { "type": "string" },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-card"
+    }
+  }
+}

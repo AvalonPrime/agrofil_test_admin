@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_about_impacts",
+  "info": {
+    "displayName": "2. Impact / цифры",
+    "icon": "chartBubble"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "productsLabel": { "type": "string" },
+    "suppliersLabel": { "type": "string" },
+    "teamLabel": { "type": "string" },
+    "exportLabel": { "type": "string" },
+    "iconProducts": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "iconSuppliers": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "iconTeam": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    },
+    "iconExport": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

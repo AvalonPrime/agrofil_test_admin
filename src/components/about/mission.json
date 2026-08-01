@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_about_missions",
+  "info": {
+    "displayName": "3. Миссия и ценности",
+    "icon": "emotionHappy"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "text": { "type": "text" },
+    "cta": { "type": "string" },
+    "qualityTitle": { "type": "string" },
+    "qualityDesc": { "type": "text" },
+    "integrityTitle": { "type": "string" },
+    "integrityDesc": { "type": "text" },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"],
+      "pluginOptions": { "i18n": { "localized": false } }
+    }
+  }
+}

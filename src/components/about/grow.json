@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_about_grows",
+  "info": {
+    "displayName": "5. Что производим",
+    "icon": "seed"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "text": { "type": "text" },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.label-item"
+    }
+  }
+}

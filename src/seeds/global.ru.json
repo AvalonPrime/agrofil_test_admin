@@ -1,0 +1,32 @@
+{
+  "locale": "ru",
+  "topbar": "Питаем землю для зелёного будущего качественным питанием растений",
+  "nav": {
+    "home": "Главная",
+    "about": "О нас",
+    "pages": "Страницы",
+    "products": "Продукция",
+    "service": "Продукция",
+    "blog": "Блог",
+    "contact": "Контакты",
+    "faq": "FAQ",
+    "farmPackage": "Пакет для фермы",
+    "serviceDetails": "Детали услуги",
+    "blogPost": "Статья",
+    "passwordProtected": "Защищено паролем",
+    "getStarted": "Начать",
+    "language": "Русский"
+  },
+  "footer": {
+    "description": "Agrofil Gübre — турецкий производитель удобрений: гранулированные, водорастворимые и жидкие питательные составы для здорового роста культур по всему миру.",
+    "quickLinks": "Быстрые ссылки",
+    "utilityPages": "Служебные страницы",
+    "marquee": "* Agrofil * Удобрения",
+    "phone": "+90 552 634 44 43",
+    "address": "Fevziçakmak Mah. 10762. Sok. A1-Blok No: 12C Karatay / KONYA"
+  },
+  "cta": {
+    "title": "Питаем землю для зелёного будущего",
+    "buttonLabel": "Начать"
+  }
+}

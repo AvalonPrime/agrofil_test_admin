@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_global_navs",
+  "info": {
+    "displayName": "Навигация",
+    "description": "Подписи пунктов меню",
+    "icon": "bulletList"
+  },
+  "attributes": {
+    "home": { "type": "string" },
+    "about": { "type": "string" },
+    "pages": { "type": "string" },
+    "products": { "type": "string" },
+    "service": { "type": "string" },
+    "blog": { "type": "string" },
+    "contact": { "type": "string" },
+    "faq": { "type": "string" },
+    "farmPackage": { "type": "string" },
+    "serviceDetails": { "type": "string" },
+    "blogPost": { "type": "string" },
+    "passwordProtected": { "type": "string" },
+    "getStarted": { "type": "string" },
+    "language": { "type": "string" }
+  }
+}

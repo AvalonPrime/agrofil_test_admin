@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_home_offerings",
+  "info": {
+    "displayName": "2. Группы продуктов",
+    "description": "Блок product groups / offerings",
+    "icon": "layer"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-card"
+    }
+  }
+}

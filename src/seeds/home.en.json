@@ -1,0 +1,204 @@
+{
+  "locale": "en",
+  "hero": {
+    "title": "Natural and sustainable solutions for the best harvest",
+    "exploreButton": "Explore products",
+    "scrollHint": "Scroll down",
+    "customersLabel": "Happy customer worldwide",
+    "farmersLabel": "Farmers connected",
+    "joinButton": "Get Started"
+  },
+  "offerings": {
+    "eyebrow": "Product groups",
+    "title": "Granular, water-soluble and liquid plant nutrients for healthier crops and stronger yields",
+    "items": [
+      {
+        "title": "Drip fertilizers",
+        "description": "Water-soluble NPK formulas for precise fertigation and crop feeding",
+        "slug": "drip"
+      },
+      {
+        "title": "Chemical fertilizers",
+        "description": "Specialty plant nutrients that support productive and healthy growth",
+        "slug": "chemical"
+      },
+      {
+        "title": "Organic fertilizers",
+        "description": "Natural solutions that enrich soil and support vigorous crop growth",
+        "slug": "organic"
+      },
+      {
+        "title": "Orgamineral fertilizers",
+        "description": "Combined organic and mineral nutrition for balanced plant development",
+        "slug": "orgamineral"
+      },
+      {
+        "title": "Microelement fertilizers",
+        "description": "Essential micronutrients that improve plant quality and crop performance",
+        "slug": "micro"
+      }
+    ]
+  },
+  "methods": {
+    "eyebrow": "Product methods",
+    "title": "Quality and innovative fertilizer groups for stronger agricultural results",
+    "viewButton": "View products",
+    "items": [
+      {
+        "title": "Organic fertilizers",
+        "description": "Give your plants the natural nourishment they deserve with our premium organic fertilizers",
+        "slug": "organic"
+      },
+      {
+        "title": "Chemical fertilizers",
+        "description": "Achieve optimal growth for your crops and experience incredible yields with our advanced chemical fertilizers",
+        "slug": "chemical"
+      },
+      {
+        "title": "Drip fertilizers",
+        "description": "Give your plants the natural nourishment they deserve with our premium drip NPK fertilizers",
+        "slug": "drip"
+      },
+      {
+        "title": "Microelements",
+        "description": "Give your plants the natural nourishment they deserve with our premium microelement fertilizers",
+        "slug": "micro"
+      },
+      {
+        "title": "Orgamineral fertilizers",
+        "description": "Give your plants the natural nourishment they deserve with our premium orgamineral fertilizers",
+        "slug": "orgamineral"
+      }
+    ]
+  },
+  "about": {
+    "productsLabel": "Fertilizer products",
+    "soilLabel": "Healthy soil focus",
+    "title": "Green solutions: advancing fertilizer for a healthier planet",
+    "paragraph1": "Agrofil Gübre is a Turkish fertilizer manufacturer established in 2019, producing top-quality granular, water-soluble and liquid plant nutrients for various agricultural crops.",
+    "paragraph2": "Built on agronomic experience and farmer needs, we support healthy crop growth while expanding our products and export activities to new markets worldwide.",
+    "viewMoreButton": "View more",
+    "harvestLabel": "Best harvest focus",
+    "yearsLabel": "Years active",
+    "sectionLabel": "About"
+  },
+  "trustedText": "Trusted by leading agricultural partners",
+  "products": {
+    "eyebrow": "Our products",
+    "title": "Top-quality plant nutrients for healthy and vigorous crop growth",
+    "items": [
+      {
+        "title": "Drip fertilizers",
+        "slug": "drip"
+      },
+      {
+        "title": "Organic fertilizers",
+        "slug": "organic"
+      },
+      {
+        "title": "Chemical fertilizers",
+        "slug": "chemical"
+      },
+      {
+        "title": "Microelements",
+        "slug": "micro"
+      }
+    ]
+  },
+  "choose": {
+    "eyebrow": "Why Choose Agrofil",
+    "title": "Innovative and sustainable fertilizers that enhance productivity and support healthy crop growth",
+    "items": [
+      {
+        "title": "Quality first",
+        "description": "We guarantee our products and work quality as our top priority and responsibility",
+        "slug": "quality"
+      },
+      {
+        "title": "Integrity",
+        "description": "Our growth is based on reliability, transparency and honesty with our customers",
+        "slug": "integrity"
+      },
+      {
+        "title": "Continuous innovation",
+        "description": "We use the best raw materials and keep innovating year after year",
+        "slug": "innovation"
+      },
+      {
+        "title": "Global ambition",
+        "description": "We expand our work and products worldwide to reach new agricultural markets",
+        "slug": "global"
+      }
+    ]
+  },
+  "focus": {
+    "word1": "Fertilizer",
+    "word2": "for a",
+    "word3": "Greener",
+    "word4": "Future",
+    "items": [
+      {
+        "title": "Focus on sustainability",
+        "description": "Innovative approaches that address climate change and support environmental sustainability",
+        "slug": "eco"
+      },
+      {
+        "title": "Balanced plant nutrition",
+        "description": "Organic and chemical fertilizers that enrich soil and improve crop quality and quantity",
+        "slug": "balanced"
+      },
+      {
+        "title": "Top quality nutrients",
+        "description": "High-quality plant nutrients for healthy and vigorous crop growth worldwide",
+        "slug": "quality"
+      }
+    ]
+  },
+  "process": {
+    "title": "Our product approach",
+    "subtitle": "We offer efficient solutions with quality and innovative product groups in agriculture",
+    "viewButton": "View products",
+    "items": [
+      {
+        "title": "Soil enrichment",
+        "description": "Organic fertilizers give plants natural nourishment for healthy, sustainable crops",
+        "slug": "soil"
+      },
+      {
+        "title": "Nutrient formulas",
+        "description": "Granular, water-soluble and liquid plant nutrients for various agricultural crops",
+        "slug": "nutrient"
+      },
+      {
+        "title": "Higher yields",
+        "description": "Advanced chemical fertilizers help achieve optimal growth and incredible yields",
+        "slug": "yields"
+      },
+      {
+        "title": "Balanced nutrition",
+        "description": "Orgamineral fertilizers combine organic and mineral support for vigorous crops",
+        "slug": "balanced"
+      },
+      {
+        "title": "Drip fertigation",
+        "description": "Premium drip NPK fertilizers deliver precise nourishment through fertigation",
+        "slug": "drip"
+      },
+      {
+        "title": "Microelement care",
+        "description": "Microelement fertilizers supply essential nutrients for stronger plant performance",
+        "slug": "micro"
+      }
+    ]
+  },
+  "impact": {
+    "title": "Enhancing agricultural productivity with fertilizers that nourish the earth for a greener future",
+    "text": "The fertilizer sector enriches soil with essential nutrients, improving the quality and quantity of yields while supporting sustainable farming and global food security",
+    "yieldLabel": "Increase in crop yield with Agrofil fertilizer solutions",
+    "supportLabel": "Supporting farmers with reliable plant nutrition worldwide"
+  },
+  "cta": {
+    "title": "Nourishing the earth for a greener future",
+    "buttonLabel": "Get Started"
+  }
+}

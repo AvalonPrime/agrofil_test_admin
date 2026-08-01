@@ -1,0 +1,132 @@
+{
+  "locale": "tr",
+  "hero": {
+    "eyebrow": "Hakkımızda",
+    "title": "En iyi hasat için doğal ve sürdürülebilir çözümler",
+    "cta": "Ürünlerimiz",
+    "cardTitle": "Dünya çapında çiftçileri destekliyoruz",
+    "cardText": "Çiftçilerin sağlıklı ve güçlü ürün yetiştirme ihtiyaçlarını karşılayan yüksek kaliteli bitki besin maddeleri sunuyoruz"
+  },
+  "impact": {
+    "eyebrow": "Etkimiz",
+    "title": "2019’dan bu yana deneyimimiz; ihracat büyümesi, ortaklıklar ve güvenilir gübre üretimini yansıtır",
+    "productsLabel": "Gübre ürünleri",
+    "suppliersLabel": "Tedarikçi şirketler",
+    "teamLabel": "Ekip üyeleri",
+    "exportLabel": "İhracat süreçleri"
+  },
+  "mission": {
+    "eyebrow": "Misyon & vizyon",
+    "title": "Verimliliği artıran ve sağlıklı ürün büyümesini destekleyen yenilikçi ve sürdürülebilir gübreler",
+    "text": "Agrofil Gübre olarak tarımsal verimliliği artırmak ve sağlıklı ürün büyümesini desteklemek için yenilikçi ve sürdürülebilir gübreler sunuyoruz. Dünya çapındaki çiftçilerin ihtiyaçlarını karşılayan yüksek kaliteli ürünler sunmaya adadık kendimizi",
+    "cta": "Misyonumuz",
+    "qualityTitle": "Kalite",
+    "qualityDesc": "Ürünlerimizin ve işlerimizin kalitesini garanti altına almak en büyük önceliğimiz ve sorumluluğumuzdur",
+    "integrityTitle": "Bütünlük",
+    "integrityDesc": "Büyümemiz müşterilerimize karşı güvenilirlik, şeffaflık ve dürüstlük, en iyi hammaddeleri kullanma ve her yıl yenilik yapma temeline dayanmaktadır"
+  },
+  "trustedText": "Önde gelen tarım ortakları tarafından güvenilir",
+  "choose": {
+    "title": "Kalite, bütünlük ve sürdürülebilir tarım üzerine kurulu temel güçlerimiz",
+    "items": [
+      {
+        "title": "Kalite taahhüdü",
+        "description": "Ürünlerimizin ve işlerimizin kalitesini garanti altına almak en büyük önceliğimiz ve sorumluluğumuzdur",
+        "slug": "quality"
+      },
+      {
+        "title": "Sürdürülebilir inovasyon",
+        "description": "En iyi hammaddeleri kullanıyor ve her yıl yenilik yapıyoruz",
+        "slug": "innovation"
+      },
+      {
+        "title": "Küresel ortaklıklar",
+        "description": "Uluslararası alanda büyümeyi ve sürdürülebilir tarım için güçlü ortaklıklar kurmayı hedefliyoruz",
+        "slug": "global"
+      }
+    ]
+  },
+  "grow": {
+    "eyebrow": "Ne üretiyoruz",
+    "title": "Granül, suda çözünür ve sıvı formlarda en kaliteli bitki besin maddeleri",
+    "text": "Agrofil Gübre, 2019 yılında kurulan, çeşitli tarımsal ürünlere uygun granül, suda çözünür ve sıvı en kaliteli bitki besin maddelerini üreten bir Türk gübre üreticisidir",
+    "items": [
+      {
+        "title": "Organik gübreler",
+        "slug": "organic"
+      },
+      {
+        "title": "Damlama gübreler",
+        "slug": "drip"
+      },
+      {
+        "title": "Kimyasal gübreler",
+        "slug": "chemical"
+      },
+      {
+        "title": "Mikro element gübreler",
+        "slug": "micro"
+      }
+    ]
+  },
+  "quality": {
+    "eyebrow": "Sürdürülebilirlik & uygulamalar",
+    "title": "Kalite, sürdürülebilirlik ve büyüme için özenle üretim",
+    "items": [
+      {
+        "title": "Organik gübreler",
+        "description": "Bitkilerinize hak ettikleri doğal besinleri veren premium organik gübreler",
+        "slug": "organic"
+      },
+      {
+        "title": "Kimyasal gübreler",
+        "description": "Optimum büyüme ve daha yüksek verim için gelişmiş kimyasal gübreler",
+        "slug": "chemical"
+      },
+      {
+        "title": "Damlama gübreler",
+        "description": "Hassas bitki beslenmesi için premium damlama NPK gübreleri",
+        "slug": "drip"
+      },
+      {
+        "title": "Mikro element gübreler",
+        "description": "Bitki kalitesini ve performansı artıran temel mikro besinler",
+        "slug": "micro"
+      },
+      {
+        "title": "Orgamineral gübreler",
+        "description": "Sağlıklı ve güçlü ürün büyümesi için organik ve mineral beslenme",
+        "slug": "orgamineral"
+      }
+    ]
+  },
+  "insights": {
+    "eyebrow": "Ekibimiz",
+    "title": "İleri teknolojiler ve etkili uygulamalarla hassasiyet ve verimlilik",
+    "text": "Agrofil, ileri teknolojiler ve etkili uygulamalarla yönetiminde hassasiyet ve verimlilik sağlayarak ürünlerinde en yüksek kalite ve güvenilirliği sunar",
+    "qualityLabel": "Kalite",
+    "integrityLabel": "Bütünlük",
+    "innovationLabel": "İnovasyon"
+  },
+  "team": {
+    "eyebrow": "Ekibimiz",
+    "title": "Agrofil Gübre’nin arkasındaki ekibi tanıyın",
+    "members": [
+      {
+        "name": "Mahir Kanlı",
+        "role": "Kurucu Ortak",
+        "slug": "mahir"
+      },
+      {
+        "name": "Betül Kanlı",
+        "role": "CEO",
+        "slug": "betul"
+      },
+      {
+        "name": "Wasim Darwiş",
+        "role": "Üretim Yöneticisi",
+        "slug": "wasim"
+      }
+    ]
+  }
+}

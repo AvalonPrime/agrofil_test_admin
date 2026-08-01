@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_about_teams",
+  "info": {
+    "displayName": "8. Команда",
+    "icon": "user"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "members": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.team-member"
+    }
+  }
+}

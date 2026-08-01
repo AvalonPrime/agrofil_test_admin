@@ -1,0 +1,38 @@
+{
+  "kind": "singleType",
+  "collectionName": "contacts",
+  "info": {
+    "singularName": "contact",
+    "pluralName": "contacts",
+    "displayName": "Контакты",
+    "description": "Страница Contact. EN / TR / AR."
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "banner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "contact.banner",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "reach": {
+      "type": "component",
+      "repeatable": false,
+      "component": "contact.reach",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "form": {
+      "type": "component",
+      "repeatable": false,
+      "component": "contact.form",
+      "pluginOptions": { "i18n": { "localized": true } }
+    },
+    "faq": {
+      "type": "component",
+      "repeatable": false,
+      "component": "contact.faq",
+      "pluginOptions": { "i18n": { "localized": true } }
+    }
+  }
+}

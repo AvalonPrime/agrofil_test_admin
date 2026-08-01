@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_about_qualities",
+  "info": {
+    "displayName": "6. Качество / практики",
+    "icon": "check"
+  },
+  "attributes": {
+    "eyebrow": { "type": "string" },
+    "title": { "type": "text" },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-card"
+    }
+  }
+}
