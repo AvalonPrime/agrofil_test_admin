@@ -34,6 +34,7 @@ export async function configureAllContentLabels(strapi: Core.Strapi) {
         cta: '10. CTA — призыв к действию',
       },
       'api::global.global': {
+        logo: 'Логотип (шапка / футер)',
         topbar: 'Топбар — бегущая строка',
         nav: 'Навигация',
         footer: 'Футер',

@@ -5,6 +5,7 @@ import { seedProductCatalog } from './bootstrap/seedProductCatalog';
 import { seedHomeMedia } from './bootstrap/seedHomeMedia';
 import { seedAboutMedia } from './bootstrap/seedAboutMedia';
 import { seedContactMedia } from './bootstrap/seedContactMedia';
+import { seedGlobalLogo } from './bootstrap/seedGlobalLogo';
 import { configureAllContentLabels } from './bootstrap/configureAllLabels';
 import fs from 'fs';
 import path from 'path';
@@ -166,6 +167,7 @@ export default {
         (doc) => Boolean(doc?.documentId),
         'globals',
       );
+      await seedGlobalLogo(strapi);
       await seedLocalizedSingleType(
         strapi,
         'api::about.about',
