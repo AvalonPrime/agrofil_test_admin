@@ -116,9 +116,12 @@ export async function seedHomeMedia(strapi: Core.Strapi) {
     return;
   }
 
+  // Assets folder is only needed to upload new files. Existing Media Library
+  // entries (e.g. already on R2 after a DB restore) can still be linked by name.
   if (!fs.existsSync(assetsRoot())) {
-    strapi.log.warn('[seed:home-media] assets folder missing — skip');
-    return;
+    strapi.log.warn(
+      '[seed:home-media] assets folder missing — will only link existing Media Library files',
+    );
   }
 
   const home = await strapi.documents('api::home.home').findFirst({

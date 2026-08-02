@@ -38,6 +38,12 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Middlewar
           'http://localhost:3000',
           'http://127.0.0.1:3000',
           'http://localhost:3001',
+          'https://agrofiltest-production.up.railway.app',
+          // Extra origins: comma-separated full URLs, e.g. https://www.example.com
+          ...env('CORS_ORIGINS', '')
+            .split(',')
+            .map((s: string) => s.trim())
+            .filter(Boolean),
         ],
         headers: '*',
         methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'HEAD', 'OPTIONS'],

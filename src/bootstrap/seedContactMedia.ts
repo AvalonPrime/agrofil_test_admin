@@ -75,8 +75,9 @@ export async function seedContactMedia(strapi: Core.Strapi) {
   }
 
   if (!fs.existsSync(assetsRoot())) {
-    strapi.log.warn('[seed:contact-media] assets folder missing — skip');
-    return;
+    strapi.log.warn(
+      '[seed:contact-media] assets folder missing — will only link existing Media Library files',
+    );
   }
 
   const contact = await strapi.documents('api::contact.contact').findFirst({

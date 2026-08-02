@@ -108,8 +108,9 @@ export async function seedAboutMedia(strapi: Core.Strapi) {
   }
 
   if (!fs.existsSync(assetsRoot())) {
-    strapi.log.warn('[seed:about-media] assets folder missing — skip');
-    return;
+    strapi.log.warn(
+      '[seed:about-media] assets folder missing — will only link existing Media Library files',
+    );
   }
 
   const about = await strapi.documents('api::about.about').findFirst({
